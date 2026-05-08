@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>Student Management</h1>
+            <p>Manage your student records efficiently</p>
+        </header>
+        
+        <main class="main-content">
+            <div class="left-panel">
+                <div class="glass-panel form-panel">
+                    <div class="panel-header">
+                        <h2>Student Details</h2>
+                    </div>
+                    <form id="form" action="">
+                        <div class="form-group">
+                            <label for="name">Student Name</label>
+                            <input id="name" type="text" placeholder="Enter student name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="father">Father's Name</label>
+                            <input id="father" type="text" placeholder="Enter father's name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mother">Mother's Name</label>
+                            <input id="mother" type="text" placeholder="Enter mother's name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Age</label>
+                                <input id="age" type="number" placeholder="Age" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="percentage">Percentage</label>
+                                <input id="percentage" type="text" placeholder="Percentage" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="submit-btn">Save Student Data</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="glass-panel data-panel">
+                    <div class="panel-header">
+                        <h2 id="show-heading">Student Records</h2>
+                    </div>
+                    <div id="show" class="student-grid">
+                        <!-- Student cards injected here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
